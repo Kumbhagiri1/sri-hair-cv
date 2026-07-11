@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sri Hari Rao Devara | Senior Power BI Developer</title>
+    <meta name="description" content="Portfolio and Resume of Sri Hari Rao Devara, Senior Power BI Developer with 6.7 years of experience in Business Intelligence and Data Analytics.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        corporate: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0ea5e9',
+                            800: '#075985',
+                            900: '#0c4a6e',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            background-color: #f8fafc;
+            background-image: 
+                radial-gradient(at 0% 0%, hsla(202,100%,94%,1) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, hsla(213,100%,94%,1) 0px, transparent 50%);
+            background-attachment: fixed;
+            color: #0f172a;
+        }
+
+        /* Glassmorphism Utilities */
+        .glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .glass-dark {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Scroll Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+
+        .timeline-dot::before {
+            content: '';
+            position: absolute;
+            left: -37px;
+            top: 6px;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background: #0ea5e9;
+            border: 4px solid #f0f9ff;
+            box-shadow: 0 0 0 4px white;
+            z-index: 10;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-corporate-500 selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="font-heading font-bold text-2xl tracking-tighter text-corporate-900">SRI HARI</a>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#about" class="text-sm font-medium text-gray-600 hover:text-corporate-500 transition-colors">About</a>
+                    <a href="#skills" class="text-sm font-medium text-gray-600 hover:text-corporate-500 transition-colors">Skills</a>
+                    <a href="#experience" class="text-sm font-medium text-gray-600 hover:text-corporate-500 transition-colors">Experience</a>
+                    <a href="#projects" class="text-sm font-medium text-gray-600 hover:text-corporate-500 transition-colors">Projects</a>
+                    <a href="#contact" class="px-5 py-2.5 rounded-full bg-corporate-900 text-white text-sm font-medium hover:bg-corporate-800 transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">Hire Me</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center pt-20 relative overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <!-- Decorative blur blobs -->
+            <div class="absolute top-20 left-10 w-72 h-72 bg-blue-200 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-blob"></div>
+            <div class="absolute top-40 right-10 w-72 h-72 bg-cyan-200 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-blob animation-delay-2000"></div>
+            <div class="absolute -bottom-8 left-40 w-72 h-72 bg-sky-200 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-blob animation-delay-4000"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div class="text-left reveal">
+                <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-corporate-50 border border-corporate-100 text-corporate-800 text-xs font-semibold uppercase tracking-wider mb-6">
+                    <span class="w-2 h-2 rounded-full bg-corporate-500 animate-pulse"></span>
+                    <span>Available for Opportunities</span>
+                </div>
+                <h1 class="font-heading text-5xl sm:text-6xl lg:text-7xl font-bold text-gray-900 leading-tight mb-4">
+                    Transforming Data into <br/>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-corporate-500 to-corporate-800">Business Intelligence</span>
+                </h1>
+                <p class="text-xl text-gray-600 mb-8 max-w-lg leading-relaxed">
+                    Senior Power BI Developer & Data Analytics Specialist helping Fortune 500 companies drive actionable insights through data.
+                </p>
+                <div class="flex flex-wrap items-center gap-4">
+                    <a href="#contact" class="px-8 py-3.5 rounded-full bg-corporate-900 text-white font-medium hover:bg-corporate-800 transition-all shadow-xl hover:shadow-2xl transform hover:-translate-y-1">
+                        Let's Talk
+                    </a>
+                    <a href="#resume" class="px-8 py-3.5 rounded-full bg-white text-corporate-900 border border-gray-200 font-medium hover:bg-gray-50 transition-all shadow-sm">
+                        <i class="fa-solid fa-download mr-2"></i> Download CV
+                    </a>
+                    <a href="https://www.linkedin.com/in/sri-hari-a4486b221" target="_blank" class="w-12 h-12 rounded-full bg-white flex items-center justify-center text-corporate-800 border border-gray-200 hover:bg-[#0A66C2] hover:text-white hover:border-[#0A66C2] transition-all shadow-sm">
+                        <i class="fa-brands fa-linkedin-in text-xl"></i>
+                    </a>
+                </div>
+                
+                <div class="mt-12 grid grid-cols-3 gap-6 pt-8 border-t border-gray-200">
+                    <div>
+                        <div class="text-3xl font-bold text-corporate-900">6.7+</div>
+                        <div class="text-sm text-gray-500 mt-1">Years Experience</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-bold text-corporate-900">30+</div>
+                        <div class="text-sm text-gray-500 mt-1">Enterprise Dashboards</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-bold text-corporate-900">60%</div>
+                        <div class="text-sm text-gray-500 mt-1">Automation Efficiency</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="relative reveal hidden lg:block">
+                <div class="aspect-[4/5] rounded-[2rem] overflow-hidden glass p-4 shadow-2xl relative">
+                    <!-- Placeholder for Professional Photo -->
+                    <div class="w-full h-full rounded-2xl bg-gradient-to-br from-gray-100 to-gray-200 flex items-center justify-center border border-white relative overflow-hidden">
+                        <i class="fa-solid fa-user-tie text-9xl text-gray-300"></i>
+                        <div class="absolute inset-0 bg-corporate-900/5"></div>
+                    </div>
+                    
+                    <!-- Floating Badge -->
+                    <div class="absolute -left-8 top-1/4 glass px-6 py-4 rounded-xl shadow-xl flex items-center gap-4 animate-bounce" style="animation-duration: 3s;">
+                        <div class="w-12 h-12 rounded-full bg-[#F2C811] flex items-center justify-center">
+                            <i class="fa-solid fa-chart-simple text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-gray-500 font-medium">Certified</p>
+                            <p class="font-bold text-gray-900 text-sm">PL-300 Analyst</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+                <div class="lg:col-span-5 reveal">
+                    <h2 class="font-heading text-4xl font-bold text-gray-900 mb-6">Bridging the gap between <span class="text-corporate-500">raw data</span> and strategic decisions.</h2>
+                    <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                        Results-driven Senior Power BI Developer with comprehensive expertise in Business Intelligence, Data Analytics, and Enterprise Reporting. 
+                    </p>
+                    <p class="text-gray-600 mb-8 leading-relaxed">
+                        Extensive experience across the complete BI lifecycle—from data extraction and complex modeling to ETA development, DAX programming, and executive dashboard design for Healthcare, Finance, and Sales domains.
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="flex -space-x-4">
+                            <img class="w-10 h-10 rounded-full border-2 border-white object-cover" src="https://ui-avatars.com/api/?name=F&background=random" alt="Client 1">
+                            <img class="w-10 h-10 rounded-full border-2 border-white object-cover" src="https://ui-avatars.com/api/?name=M&background=random" alt="Client 2">
+                            <img class="w-10 h-10 rounded-full border-2 border-white object-cover" src="https://ui-avatars.com/api/?name=H&background=random" alt="Client 3">
+                        </div>
+                        <p class="text-sm font-medium text-gray-600">Trusted by <span class="text-gray-900 font-bold">100+</span> Business Users globally.</p>
+                    </div>
+                </div>
+                
+                <div class="lg:col-span-7 grid grid-cols-2 gap-6 reveal">
+                    <!-- Expertise Cards -->
+                    <div class="glass p-8 rounded-2xl bg-gray-50 border border-gray-100 hover:shadow-xl transition-all hover:-translate-y-1">
+                        <i class="fa-solid fa-database text-3xl text-corporate-500 mb-4"></i>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Data Modeling</h3>
+                        <p class="text-gray-600 text-sm">Star & Snowflake schemas, complex relationships, and performance-tuned semantics.</p>
+                    </div>
+                    <div class="glass p-8 rounded-2xl bg-gray-50 border border-gray-100 hover:shadow-xl transition-all hover:-translate-y-1 mt-8">
+                        <i class="fa-solid fa-chart-pie text-3xl text-corporate-500 mb-4"></i>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">DAX & Power Query</h3>
+                        <p class="text-gray-600 text-sm">Advanced measures, dynamic calculations, ETL workflows and data transformation.</p>
+                    </div>
+                    <div class="glass p-8 rounded-2xl bg-gray-50 border border-gray-100 hover:shadow-xl transition-all hover:-translate-y-1 -mt-8">
+                        <i class="fa-solid fa-gears text-3xl text-corporate-500 mb-4"></i>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Automation</h3>
+                        <p class="text-gray-600 text-sm">Power Automate integration, scheduled refreshes, and process efficiency.</p>
+                    </div>
+                    <div class="glass p-8 rounded-2xl bg-gray-50 border border-gray-100 hover:shadow-xl transition-all hover:-translate-y-1">
+                        <i class="fa-solid fa-shield-halved text-3xl text-corporate-500 mb-4"></i>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Administration</h3>
+                        <p class="text-gray-600 text-sm">Row Level Security (RLS), workspaces, gateways, and report deployment.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-24 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <h2 class="font-heading text-4xl font-bold text-gray-900 mb-4">Core Competencies</h2>
+                <p class="text-lg text-gray-600">A comprehensive toolkit utilized to build robust, scalable, and secure enterprise reporting solutions.</p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-8 gap-4 reveal">
+                <!-- Skill items generated dynamically -->
+                <script>
+                    const skills = [
+                        {name: 'Power BI', icon: 'fa-chart-bar'}, {name: 'DAX', icon: 'fa-square-root-variable'}, 
+                        {name: 'Power Query', icon: 'fa-filter'}, {name: 'SQL Server', icon: 'fa-server'}, 
+                        {name: 'Fabric', icon: 'fa-cloud'}, {name: 'Data Modeling', icon: 'fa-diagram-project'}, 
+                        {name: 'ETL', icon: 'fa-arrow-right-arrow-left'}, {name: 'Power Automate', icon: 'fa-bolt'},
+                        {name: 'RLS Security', icon: 'fa-lock'}, {name: 'SSRS', icon: 'fa-file-lines'},
+                        {name: 'SSAS', icon: 'fa-cubes'}, {name: 'KPI Reporting', icon: 'fa-gauge-high'}
+                    ];
+                    
+                    document.write(skills.map(skill => `
+                        <div class="glass flex flex-col items-center justify-center p-6 rounded-xl hover:bg-white hover:shadow-lg transition-all cursor-pointer group">
+                            <div class="w-12 h-12 rounded-full bg-corporate-50 flex items-center justify-center mb-3 group-hover:bg-corporate-100 transition-colors">
+                                <i class="fa-solid ${skill.icon} text-xl text-corporate-600"></i>
+                            </div>
+                            <span class="text-xs font-semibold text-gray-700 text-center">${skill.name}</span>
+                        </div>
+                    `).join(''));
+                </script>
+            </div>
+
+            <!-- Technical Expertise Bars -->
+            <div class="mt-20 grid grid-cols-1 lg:grid-cols-2 gap-12 reveal">
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-8 font-heading">Technical Proficiency</h3>
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-sm font-semibold text-gray-700">Business Intelligence & Power BI</span>
+                                <span class="text-sm text-gray-500">95%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-2">
+                                <div class="bg-corporate-500 h-2 rounded-full" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-sm font-semibold text-gray-700">DAX Development</span>
+                                <span class="text-sm text-gray-500">90%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-2">
+                                <div class="bg-corporate-500 h-2 rounded-full" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-sm font-semibold text-gray-700">Data Modeling (Star/Snowflake)</span>
+                                <span class="text-sm text-gray-500">92%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-2">
+                                <div class="bg-corporate-500 h-2 rounded-full" style="width: 92%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-sm font-semibold text-gray-700">SQL Server & T-SQL</span>
+                                <span class="text-sm text-gray-500">88%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-2">
+                                <div class="bg-corporate-500 h-2 rounded-full" style="width: 88%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-8 font-heading">Achievements</h3>
+                    <div class="space-y-4">
+                        <div class="glass p-5 rounded-xl flex items-start gap-4">
+                            <div class="text-corporate-500 mt-1"><i class="fa-solid fa-trophy text-xl"></i></div>
+                            <div>
+                                <h4 class="font-bold text-gray-900">Employee of the Month (2 Times)</h4>
+                                <p class="text-sm text-gray-600">Recognized for delivering high-quality analytical solutions consistently.</p>
+                            </div>
+                        </div>
+                        <div class="glass p-5 rounded-xl flex items-start gap-4">
+                            <div class="text-corporate-500 mt-1"><i class="fa-solid fa-arrow-trend-up text-xl"></i></div>
+                            <div>
+                                <h4 class="font-bold text-gray-900">Performance Optimization</h4>
+                                <p class="text-sm text-gray-600">Improved dashboard performance by over 30% through optimized data models and DAX tuning.</p>
+                            </div>
+                        </div>
+                        <div class="glass p-5 rounded-xl flex items-start gap-4">
+                            <div class="text-corporate-500 mt-1"><i class="fa-solid fa-robot text-xl"></i></div>
+                            <div>
+                                <h4 class="font-bold text-gray-900">Reporting Automation</h4>
+                                <p class="text-sm text-gray-600">Reduced manual reporting effort by approximately 60% via Power Automate.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section id="experience" class="py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <h2 class="font-heading text-4xl font-bold text-gray-900 mb-4">Career Journey</h2>
+                <p class="text-lg text-gray-600">A track record of delivering enterprise value through data.</p>
+            </div>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="relative border-l-2 border-gray-200 ml-3 md:ml-0 md:pl-0 space-y-12">
+                    
+                    <!-- Experience 1 -->
+                    <div class="relative pl-8 md:pl-0 reveal">
+                        <div class="md:flex items-center justify-between md:flex-row-reverse w-full">
+                            <div class="timeline-dot md:left-1/2 md:-translate-x-1/2"></div>
+                            <div class="md:w-5/12 mb-2 md:mb-0">
+                                <span class="inline-block px-3 py-1 bg-corporate-50 text-corporate-600 text-sm font-semibold rounded-full mb-2">August 2023 – Present</span>
+                            </div>
+                            <div class="md:w-5/12 md:text-right">
+                                <h3 class="text-xl font-bold text-gray-900">Senior Power BI Developer</h3>
+                                <h4 class="text-md font-medium text-corporate-500 mb-3">Firstsource Solutions Limited</h4>
+                                <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                                    Designed enterprise-scale dashboards for Healthcare Collections and Financial Reporting. Automated reporting reducing manual effort by 60%, and improved performance by 30%.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experience 2 -->
+                    <div class="relative pl-8 md:pl-0 reveal">
+                        <div class="md:flex items-center justify-between w-full">
+                            <div class="timeline-dot md:left-1/2 md:-translate-x-1/2"></div>
+                            <div class="md:w-5/12 mb-2 md:mb-0 md:text-right">
+                                <span class="inline-block px-3 py-1 bg-gray-100 text-gray-600 text-sm font-semibold rounded-full mb-2">Dec 2021 – June 2023</span>
+                            </div>
+                            <div class="md:w-5/12">
+                                <h3 class="text-xl font-bold text-gray-900">Assistant Manager – Power BI Developer</h3>
+                                <h4 class="text-md font-medium text-gray-700 mb-3">WNS Global Services</h4>
+                                <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                                    Developed interactive dashboards for Microsoft operations. Built advanced DAX KPIs, configured RLS, and managed workspace permissions and gateways.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experience 3 -->
+                    <div class="relative pl-8 md:pl-0 reveal">
+                        <div class="md:flex items-center justify-between md:flex-row-reverse w-full">
+                            <div class="timeline-dot md:left-1/2 md:-translate-x-1/2"></div>
+                            <div class="md:w-5/12 mb-2 md:mb-0">
+                                <span class="inline-block px-3 py-1 bg-gray-100 text-gray-600 text-sm font-semibold rounded-full mb-2">July 2019 – Dec 2021</span>
+                            </div>
+                            <div class="md:w-5/12 md:text-right">
+                                <h3 class="text-xl font-bold text-gray-900">Software Engineer (TCS Client)</h3>
+                                <h4 class="text-md font-medium text-gray-700 mb-3">Insight Mobi Solutions</h4>
+                                <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                                    Developed SQL queries, performed ETL processes, and built dimensional data models. Created operational reports from multiple enterprise data sources.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-24 bg-gray-900 text-white relative overflow-hidden">
+        <div class="absolute inset-0 z-0 opacity-20">
+            <div class="absolute top-0 right-0 w-96 h-96 bg-corporate-500 rounded-full mix-blend-screen filter blur-[100px]"></div>
+            <div class="absolute bottom-0 left-0 w-96 h-96 bg-blue-600 rounded-full mix-blend-screen filter blur-[100px]"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <h2 class="font-heading text-4xl font-bold mb-4">Featured Enterprise Projects</h2>
+                <p class="text-lg text-gray-400">Showcasing complex analytical solutions delivered across various domains.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Project 1 -->
+                <div class="glass-dark rounded-2xl overflow-hidden group reveal">
+                    <div class="h-48 bg-gray-800 relative overflow-hidden flex items-center justify-center">
+                        <i class="fa-solid fa-notes-medical text-6xl text-gray-600 group-hover:scale-110 transition-transform duration-500"></i>
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#0f172a] to-transparent"></div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-2">Healthcare Collections Analytics</h3>
+                        <p class="text-gray-400 text-sm mb-6 line-clamp-3">
+                            Enterprise dashboards for monitoring healthcare collections, payment recovery, bad debt analysis, insurance performance, and operational KPIs. 
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="text-xs bg-gray-800 text-gray-300 px-2 py-1 rounded">Power BI</span>
+                            <span class="text-xs bg-gray-800 text-gray-300 px-2 py-1 rounded">DAX</span>
+                            <span class="text-xs bg-gray-800 text-gray-300 px-2 py-1 rounded">Healthcare Analytics</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="glass-dark rounded-2xl overflow-hidden group reveal">
+                    <div class="h-48 bg-gray-800 relative overflow-hidden flex items-center justify-center">
+                        <i class="fa-solid fa-chart-line text-6xl text-gray-600 group-hover:scale-110 transition-transform duration-500"></i>
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#0f172a] to-transparent"></div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-2">Financial Performance Dashboard</h3>
+                        <p class="text-gray-400 text-sm mb-6 line-clamp-3">
+                            Executive financial dashboards integrating multiple enterprise data sources for P&L reporting, Budget vs Actual analysis, and Gross Profit insights.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="text-xs bg-gray-800 text-gray-300 px-2 py-1 rounded">Financial Reporting</span>
+                            <span class="text-xs bg-gray-800 text-gray-300 px-2 py-1 rounded">Data Modeling</span>
+                            <span class="text-xs bg-gray-800 text-gray-300 px-2 py-1 rounded">Executive Scorecards</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="glass-dark rounded-2xl overflow-hidden group reveal">
+                    <div class="h-48 bg-gray-800 relative overflow-hidden flex items-center justify-center">
+                        <i class="fa-brands fa-microsoft text-6xl text-gray-600 group-hover:scale-110 transition-transform duration-500"></i>
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#0f172a] to-transparent"></div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-2">Microsoft Content Moderation</h3>
+                        <p class="text-gray-400 text-sm mb-6 line-clamp-3">
+                            Business intelligence solutions supporting Microsoft's Content Moderation and Catalog Operations team with operational dashboards and performance analytics.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="text-xs bg-gray-800 text-gray-300 px-2 py-1 rounded">RLS Security</span>
+                            <span class="text-xs bg-gray-800 text-gray-300 px-2 py-1 rounded">KPI Monitoring</span>
+                            <span class="text-xs bg-gray-800 text-gray-300 px-2 py-1 rounded">Enterprise Scale</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="glass-dark rounded-2xl overflow-hidden group reveal">
+                    <div class="h-48 bg-gray-800 relative overflow-hidden flex items-center justify-center">
+                        <i class="fa-solid fa-plane-departure text-6xl text-gray-600 group-hover:scale-110 transition-transform duration-500"></i>
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#0f172a] to-transparent"></div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-2">Travel Expense Analytics</h3>
+                        <p class="text-gray-400 text-sm mb-6 line-clamp-3">
+                            Dashboards for monitoring travel expenditure across multiple business units, providing Budget vs Actual, Department Cost, and Regional Spend analysis.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="text-xs bg-gray-800 text-gray-300 px-2 py-1 rounded">Cost Analysis</span>
+                            <span class="text-xs bg-gray-800 text-gray-300 px-2 py-1 rounded">SQL Server</span>
+                            <span class="text-xs bg-gray-800 text-gray-300 px-2 py-1 rounded">Automated Refresh</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications & Resume -->
+    <section id="resume" class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <!-- Certifications -->
+                <div class="reveal">
+                    <h2 class="font-heading text-3xl font-bold text-gray-900 mb-8">Licenses & Certifications</h2>
+                    <div class="space-y-4">
+                        <div class="glass p-6 rounded-2xl border border-gray-200 flex items-center gap-6 hover:shadow-md transition-shadow">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Microsoft_logo.svg/512px-Microsoft_logo.svg.png" class="w-12 h-12 object-contain" alt="Microsoft">
+                            <div>
+                                <h4 class="font-bold text-gray-900 text-lg">PL-300 Power BI Data Analyst</h4>
+                                <p class="text-gray-500 text-sm">Microsoft Certification</p>
+                            </div>
+                            <div class="ml-auto text-corporate-500 text-2xl">
+                                <i class="fa-solid fa-certificate"></i>
+                            </div>
+                        </div>
+                        <div class="glass p-6 rounded-2xl border border-gray-200 flex items-center gap-6 hover:shadow-md transition-shadow">
+                            <i class="fa-solid fa-bolt text-4xl text-blue-500 w-12 text-center"></i>
+                            <div>
+                                <h4 class="font-bold text-gray-900 text-lg">Power Automate Fundamentals</h4>
+                                <p class="text-gray-500 text-sm">Microsoft Integration</p>
+                            </div>
+                        </div>
+                        <div class="glass p-6 rounded-2xl border border-gray-200 flex items-center gap-6 hover:shadow-md transition-shadow">
+                            <i class="fa-brands fa-jira text-4xl text-blue-600 w-12 text-center"></i>
+                            <div>
+                                <h4 class="font-bold text-gray-900 text-lg">Agile & Jira Fundamentals</h4>
+                                <p class="text-gray-500 text-sm">Project Management Methodology</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Resume Download -->
+                <div class="reveal">
+                    <div class="glass p-10 rounded-3xl border border-corporate-100 bg-corporate-50/30 text-center h-full flex flex-col justify-center items-center">
+                        <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center shadow-sm mb-6 text-corporate-600 text-3xl">
+                            <i class="fa-regular fa-file-pdf"></i>
+                        </div>
+                        <h3 class="font-heading text-2xl font-bold text-gray-900 mb-4">Professional Resume</h3>
+                        <p class="text-gray-600 mb-8 max-w-sm mx-auto">
+                            Download my complete resume to view detailed project descriptions, full work history, and educational background.
+                        </p>
+                        <div class="flex gap-4">
+                            <!-- In a real site, href points to actual PDF -->
+                            <a href="#" class="px-6 py-3 rounded-xl bg-corporate-900 text-white font-medium hover:bg-corporate-800 transition-all shadow-md flex items-center gap-2">
+                                <i class="fa-solid fa-download"></i> Download PDF
+                            </a>
+                            <button onclick="window.print()" class="px-6 py-3 rounded-xl bg-white border border-gray-200 text-gray-700 font-medium hover:bg-gray-50 transition-all flex items-center gap-2">
+                                <i class="fa-solid fa-print"></i> Print
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-white relative border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <div class="reveal">
+                    <h2 class="font-heading text-4xl font-bold text-gray-900 mb-6">Let's Connect</h2>
+                    <p class="text-lg text-gray-600 mb-10">
+                        Currently open for new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-4 group">
+                            <div class="w-12 h-12 rounded-full bg-corporate-50 flex items-center justify-center text-corporate-600 group-hover:bg-corporate-500 group-hover:text-white transition-all">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-500 font-medium">Email Me</p>
+                                <a href="mailto:Sriharidevara999@gmail.com" class="text-lg font-bold text-gray-900 hover:text-corporate-500 transition-colors">Sriharidevara999@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 group">
+                            <div class="w-12 h-12 rounded-full bg-corporate-50 flex items-center justify-center text-corporate-600 group-hover:bg-corporate-500 group-hover:text-white transition-all">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-500 font-medium">Call Me</p>
+                                <a href="tel:+918978722894" class="text-lg font-bold text-gray-900 hover:text-corporate-500 transition-colors">+91 89787 22894</a>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 group">
+                            <div class="w-12 h-12 rounded-full bg-corporate-50 flex items-center justify-center text-corporate-600 group-hover:bg-[#0A66C2] group-hover:text-white transition-all">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-500 font-medium">LinkedIn</p>
+                                <a href="https://www.linkedin.com/in/sri-hari-a4486b221" target="_blank" class="text-lg font-bold text-gray-900 hover:text-[#0A66C2] transition-colors">Connect professionally</a>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 group">
+                            <div class="w-12 h-12 rounded-full bg-corporate-50 flex items-center justify-center text-corporate-600 group-hover:bg-gray-800 group-hover:text-white transition-all">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-500 font-medium">Location</p>
+                                <p class="text-lg font-bold text-gray-900">Kadapa, Andhra Pradesh, India</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reveal">
+                    <form class="glass p-8 rounded-3xl shadow-lg border border-gray-100" onsubmit="event.preventDefault(); alert('In a real environment, this would send an email!');">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6">Send a Message</h3>
+                        <div class="space-y-4">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Name</label>
+                                <input type="text" required class="w-full px-4 py-3 rounded-xl bg-white border border-gray-200 focus:outline-none focus:ring-2 focus:ring-corporate-500 transition-shadow">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                                <input type="email" required class="w-full px-4 py-3 rounded-xl bg-white border border-gray-200 focus:outline-none focus:ring-2 focus:ring-corporate-500 transition-shadow">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+                                <textarea rows="4" required class="w-full px-4 py-3 rounded-xl bg-white border border-gray-200 focus:outline-none focus:ring-2 focus:ring-corporate-500 transition-shadow resize-none"></textarea>
+                            </div>
+                            <button type="submit" class="w-full py-3.5 rounded-xl bg-corporate-900 text-white font-bold hover:bg-corporate-800 transition-colors shadow-md mt-2">
+                                Send Message
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="text-2xl font-heading font-bold text-white tracking-tighter">
+                    SRI HARI
+                </div>
+                <div class="flex space-x-6 text-sm">
+                    <a href="#about" class="hover:text-white transition-colors">About</a>
+                    <a href="#skills" class="hover:text-white transition-colors">Skills</a>
+                    <a href="#experience" class="hover:text-white transition-colors">Experience</a>
+                    <a href="#projects" class="hover:text-white transition-colors">Projects</a>
+                </div>
+                <div class="text-sm">
+                    &copy; 2026 Sri Hari Rao Devara. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Navbar blur effect on scroll
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 20) {
+                navbar.classList.add('glass', 'shadow-sm');
+                navbar.classList.remove('bg-transparent');
+            } else {
+                navbar.classList.remove('glass', 'shadow-sm');
+                navbar.classList.add('bg-transparent');
+            }
+        });
+
+        // Intersection Observer for scroll animations
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
